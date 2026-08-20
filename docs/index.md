@@ -132,7 +132,6 @@ $$
     to configure it on all your pages if they are more Maths-heavy than these
     simple starter pages.
 
-<script id="MathJax-script" src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
 <script>
   window.MathJax = {
     tex: {
@@ -146,12 +145,18 @@ $$
       processHtmlClass: "arithmatex"
     }
   };
-
-  document$.subscribe(() => {
-    MathJax.startup.output.clearCache()
-    MathJax.typesetClear()
-    MathJax.texReset()
-    MathJax.typesetPromise()
+</script>
+<script id="MathJax-script" src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    if (typeof document$ === "undefined") return;
+    document$.subscribe(() => {
+      if (!window.MathJax || !MathJax.startup) return;
+      MathJax.startup.output.clearCache()
+      MathJax.typesetClear()
+      MathJax.texReset()
+      MathJax.typesetPromise()
+    })
   })
 </script>
 

@@ -2,27 +2,87 @@
 site_url = "https://www.jamin.com/"
 site_name = "Jamin's  site"
 # site_description = "Your project description"
-# site_author = "Your name"
+# site_author = "Jamin"
 
-# copyright = "Copyright &copy; 2026 Your name"
+# copyright = "Copyright &copy; 2026 Jamin"
 
 # repo_url = "https://github.com/user/repo"
 # repo_name = "user/repo"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
+  { "大厅" = [
+      "hall/index.md",
+      { "旅人" = "hall/traveler.md" },
+      { "冒险者档案" = "hall/profile.md" },
+    ]
+  },
+  { "委托" = [
+      "quests/index.md",
+      { "日常悬赏" = [
+          "quests/daily/index.md",
+          { "示例" = "quests/daily/sample.md" },
+        ]
+      },
+      { "史诗篇章" = [
+          "quests/epic/index.md",
+          { "示例" = "quests/epic/sample.md" },
+        ]
+      },
+      { "未知探索" = [
+          "quests/unknown/index.md",
+          { "示例" = "quests/unknown/sample.md" },
+        ]
+      },
+    ]
+  },
+  { "陈列室" = [
+      "gallery/index.md",
+      { "宝石与护甲" = [
+          "gallery/gems-armor/index.md",
+          { "示例" = "gallery/gems-armor/sample.md" },
+        ]
+      },
+      { "锻造石与技能卷轴" = [
+          "gallery/stones-scrolls/index.md",
+          { "示例" = "gallery/stones-scrolls/sample.md" },
+        ]
+      },
+      { "信物与旗帜" = [
+          "gallery/tokens-banners/index.md",
+          { "示例" = "gallery/tokens-banners/sample.md" },
+        ]
+      },
+      { "星盘与火焰" = [
+          "gallery/astrolabe-flame/index.md",
+          { "示例" = "gallery/astrolabe-flame/sample.md" },
+        ]
+      },
+    ]
+  },
+  { "酒馆" = [
+      "tavern/index.md",
+      { "吟游诗人·每周见闻" = "tavern/bard-weekly.md" },
+      { "浮光与回响" = "tavern/light-echo.md" },
+      { "炉边夜话·主题随想" = "tavern/fireside.md" },
+    ]
+  },
+  { "回廊" = [
+      "corridor/index.md",
+      { "仓库" = "corridor/warehouse.md" },
+      { "工具架" = "corridor/tool-shelf.md" },
+    ]
+  },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
-# variant = "classic"
+variant = "modern"
 # custom_dir = "overrides"
 # favicon = "images/favicon.png"
-language = "en"
+language = "zh"
 features = [
   "announce.dismiss",
   # "content.action.edit",
@@ -34,16 +94,16 @@ features = [
   "content.tabs.link",
   "content.tooltips",
   # "header.autohide",
-  # "navigation.expand",
+  "navigation.expand",
   "navigation.footer",
   "navigation.indexes",
   "navigation.instant",
   "navigation.instant.prefetch",
-  # "navigation.instant.progress",
+  "navigation.instant.progress",
   "navigation.path",
   # "navigation.prune",
   "navigation.sections",
-  # "navigation.tabs",
+  "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",
   "navigation.tracking",
@@ -94,12 +154,15 @@ def_list = {}
 footnotes = {}
 md_in_html = {}
 toc = {
-  permalink = true
+  permalink = true,
+  toc_depth = 3,
 }
 pymdownx.arithmatex = {
   generic = true
 }
-pymdownx.betterem = {}
+pymdownx.betterem = {
+  smart_enable = "all",
+}
 pymdownx.caret = {}
 pymdownx.details = {}
 pymdownx.emoji = {

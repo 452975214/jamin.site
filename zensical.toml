@@ -46,6 +46,7 @@ nav = [
       { "锻造石与技能卷轴" = [
           "gallery/stones-scrolls/index.md",
           { "示例" = "gallery/stones-scrolls/sample.md" },
+	  { "独立游戏开发 投产" = "gallery/stones-scrolls/独立游戏开发 投产.md" },
         ]
       },
       { "信物与旗帜" = [
@@ -62,9 +63,14 @@ nav = [
   },
   { "酒馆" = [
       "tavern/index.md",
-      { "吟游诗人·每周见闻" = "tavern/bard-weekly.md" },
-      { "浮光与回响" = "tavern/light-echo.md" },
-      { "炉边夜话·主题随想" = "tavern/fireside.md" },
+      { "吟游诗人·每周见闻" = "tavern/bard-weekly/index.md" },
+      { "浮光与回响" = [
+          "tavern/light-echo/index.md",
+          { "《人生十二法则》" = "tavern/light-echo/《人生十二法则》.md" },
+          { "《斯坦福商业决策课》" = "tavern/light-echo/《斯坦福商业决策课》.md" },
+        ]
+      },
+      { "炉边夜话·主题随想" = "tavern/fireside/index.md" },
     ]
   },
   { "回廊" = [
@@ -160,9 +166,7 @@ toc = {
 pymdownx.arithmatex = {
   generic = true
 }
-pymdownx.betterem = {
-  smart_enable = "all",
-}
+pymdownx.betterem = {}
 pymdownx.caret = {}
 pymdownx.details = {}
 pymdownx.emoji = {

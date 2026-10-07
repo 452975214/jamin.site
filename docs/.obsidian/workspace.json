@@ -13,15 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "tavern/light-echo/决策练习.md",
+                "file": "tavern/fireside/主体性和边界感.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "决策练习"
+              "title": "主体性和边界感"
+            }
+          },
+          {
+            "id": "fdd9eb1bef02595b",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.14.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.14.4"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -190,24 +203,34 @@
       "random-note:开始漫游笔记": false
     }
   },
-  "active": "fbc81392e232d9de",
+  "active": "fdd9eb1bef02595b",
   "lastOpenFiles": [
-    "gallery/stones-scrolls/独立游戏开发 投产.md",
-    "quests/epic/Templater.md",
-    "quests/epic/sample.md",
-    "quests/epic/index.md",
-    "quests/daily/Templater.md",
-    "quests/daily/index.md",
-    "quests/daily/sample.md",
-    "quests/index.md",
+    "tavern/fireside/未命名.md",
+    "tavern/fireside/如何和别人成为朋友.md",
+    "tavern/fireside/亲密.md",
+    "tavern/fireside/主体性和边界感.md",
     "tavern/light-echo/《斯坦福商业决策课》.md",
-    "tavern/light-echo/决策练习.md",
-    "quests/unknown/index.md",
-    "quests/unknown/sample.md",
-    "gallery/astrolabe-flame/index.md",
     "tavern/light-echo/《人生十二法则》.md",
+    "tavern/fireside/2026年旅行.md",
+    "tavern/fireside/index.md",
+    "tavern/bard-weekly/index.md",
+    "tavern/index.md",
+    "index.md",
     "tavern/light-echo/index.md",
-    "tavern/light-echo/Untitled.md",
+    "tavern/light-echo/决策练习.md",
+    "markdown.md",
+    "tavern/bard-weekly/未命名.md",
+    "quests/daily/index.md",
+    "gallery/tokens-banners/如何社交.md",
+    "gallery/stones-scrolls/独立游戏开发 投产.md",
+    "gallery/gems-armor/sample.md",
+    "gallery/gems-armor/经济状态概览.md",
+    "gallery/gems-armor/index.md",
+    "gallery/astrolabe-flame/index.md",
+    "corridor/warehouse.md",
+    "corridor/tool-shelf.md",
+    "corridor/index.md",
+    "hall/profile.md",
     "tavern/light-echo/《斯坦福商业决策课》.md.tmp.35116.b3f7e33dcc60",
     "tavern/light-echo/《斯坦福商业决策课》.md.tmp.35116.88624688bc88",
     "tavern/light-echo/《斯坦福商业决策课》.md.tmp.35116.7b204acf8ac2",
@@ -215,19 +238,9 @@
     "tavern/light-echo/《人生十二法则》.md.tmp.35116.1d931ef8b086",
     "quests/index.md.tmp.35116.447589b1df0b",
     "gallery/stones-scrolls/独立游戏开发 投产.md.tmp.35116.6d1c289aedaf",
-    "index.md",
-    "markdown.md",
-    "tavern/index.md",
     "tavern/light-echo/《斯坦福商业决策课》.md.tmp.35116.82f5aaf60685",
     "tavern/light-echo/《斯坦福商业决策课》.md.tmp.35116.88d206107451",
     "tavern/light-echo/《斯坦福商业决策课》.md.tmp.35116.613033240abc",
-    "tavern/fireside/index.md",
-    "tavern/bard-weekly/index.md",
-    "tavern/fireside.md",
-    "tavern/bard-weekly.md",
-    "tavern/light-echo.md",
-    "2026-08-24 项目日志.md",
-    "corridor/warehouse.md",
     "Pasted image 20260820230456.png"
   ]
 }
